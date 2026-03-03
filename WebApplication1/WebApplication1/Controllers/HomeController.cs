@@ -7,10 +7,12 @@ namespace WebApplication1.Controllers
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
+        private readonly IConfiguration configuration;
 
-        public HomeController(ILogger<HomeController> logger1)
+        public HomeController(ILogger<HomeController> logger2)
         {
-            _logger = logger1;
+            _logger = logger2;
+            this.configuration = configuration;
         }
 
         public IActionResult Index()
