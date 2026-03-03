@@ -7,10 +7,12 @@ namespace WebApplication1.Controllers
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
+        private readonly IConfiguration configuration;
 
-        public HomeController(ILogger<HomeController> logger)
+        public HomeController(ILogger<HomeController> logger2)
         {
-            _logger = logger;
+            _logger = logger2;
+            this.configuration = configuration;
         }
 
         public IActionResult Index()
@@ -18,6 +20,10 @@ namespace WebApplication1.Controllers
             return View();
         }
 
+        public IActionResult Index1()
+        {
+            return View();
+        }
         public IActionResult Privacy()
         {
             return View();
